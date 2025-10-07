@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Estratégica | Mesa de Servicio Olimpia IT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .slide {
+            min-height: 100vh;
+            scroll-snap-align: start;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .slide-content {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-200 overflow-x-hidden">
+
+    <!-- Slide Container -->
+    <main id="presentation-container">
+
+        <!-- Slide 0: Title -->
+        <section id="slide-0" class="slide flex flex-col justify-center items-center text-center p-8 bg-cover bg-center" style="background-image: linear-gradient(rgba(14, 16, 33, 0.8), rgba(14, 16, 33, 0.95)), url('https://placehold.co/1920x1080/0e1021/364aff?text=Olimpia+IT');">
+            <div class="slide-content max-w-4xl">
+                <span class="text-cyan-400 font-semibold">Propuesta para Assessment</span>
+                <h1 class="text-4xl md:text-6xl font-bold mt-2 mb-4 text-white">Evolución Estratégica de la Mesa de Servicio</h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8">Un Modelo Sistémico para la Productividad y el Alto Desempeño</p>
+                <div class="border-t-2 border-cyan-400 w-24 mx-auto mb-8"></div>
+                <p class="text-lg font-semibold">Adriana María Mora Beltrán</p>
+                <p class="text-md text-gray-400">Candidata a Service Desk Manager</p>
+            </div>
+            <div class="absolute bottom-10 animate-bounce">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400 h-8 w-8"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+        </section>
+
+        <!-- Slide 1: Razón de Ser -->
+        <section id="slide-1" class="slide p-8">
+            <div class="slide-content container mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-2 text-cyan-400">1. Subsistema Razón de Ser</h2>
+                <p class="text-xl mb-12 font-light">Nuestro Norte Estratégico</p>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                    <!-- Misión y Visión -->
+                    <div class="glass-card rounded-xl p-6 transform hover:scale-105 transition-transform duration-300">
+                        <div class="flex items-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400 h-8 w-8 mr-3"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <h3 class="text-2xl font-semibold">Misión y Visión</h3>
+                        </div>
+                        <p class="font-semibold text-cyan-300">Misión:</p>
+                        <p class="text-sm mb-3">Brindar un soporte excepcional que impulse el éxito y la operación continua de nuestros clientes.</p>
+                        <p class="font-semibold text-cyan-300">Visión:</p>
+                        <p class="text-sm">Ser la Mesa de Servicio líder, reconocida por su eficiencia, agilidad y un modelo de atención proactivo.</p>
+                    </div>
+
+                    <!-- Metas 2025 -->
+                    <div class="glass-card rounded-xl p-6 transform hover:scale-105 transition-transform duration-300">
+                        <div class="flex items-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400 h-8 w-8 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                              <h3 class="text-2xl font-semibold">Metas Clave 2025</h3>
+                        </div>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-cyan-400 flex-shrink-0"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <div>Reducir TMO a <strong class="font-bold text-white ml-1">7 minutos</strong></div>
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-cyan-400 flex-shrink-0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                <div>Nivel de Servicio > <strong class="font-bold text-white ml-1">95%</strong></div>
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-cyan-400 flex-shrink-0"><path d="m16 12-4-4-4 4"/><path d="m12 16V8"/></svg>
+                                <div>Disminuir escalamientos a N2 en un <strong class="font-bold text-white ml-1">10%</strong></div>
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-cyan-400 flex-shrink-0"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                                <div>Reducir casos Top 5 en un <strong class="font-bold text-white ml-1">20%</strong></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Punto Crítico -->
+                    <div class="bg-red-900/50 border border-red-500 rounded-xl p-6 transform hover:scale-105 transition-transform duration-300 lg:col-span-1 md:col-span-2">
+                        <div class="flex items-center mb-4">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-red-400 h-8 w-8 mr-3"><path d="m21.73 18-8-14a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                            <h3 class="text-2xl font-semibold text-red-300">Punto Crítico</h3>
+                        </div>
+                        <p class="text-lg font-semibold text-white">Fuga de Clientes</p>
+                        <p class="text-4xl font-bold text-red-400 my-2">40%</p>
+                        <p class="text-sm">de <strong class="font-bold text-white">44 clientes perdidos</strong> se retiraron por inconformidades con el soporte.</p>
+                        <p class="text-sm mt-2 font-semibold">Esto es una amenaza directa a la sostenibilidad del negocio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Técnico -->
+        <section id="slide-2" class="slide p-8">
+            <div class="slide-content container mx-auto">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-2 text-cyan-400">2. Subsistema Técnico</h2>
+                    <p class="text-xl mb-12 font-light">La Maquinaria de la Operación</p>
+                </div>
+                
+                <div class="grid md:grid-cols-5 gap-8">
+                    <div class="md:col-span-2 glass-card rounded-xl p-8 transform hover:scale-105 transition-transform duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Fortalezas</h3>
+                        <ul class="space-y-4">
+                            <li class="flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 mr-3 text-cyan-400 flex-shrink-0"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                                <div>
+                                    <h4 class="font-semibold">Alto Volumen de Gestión</h4>
+                                    <p class="text-sm text-gray-300">10,000 interacciones y 5,000 casos mensuales.</p>
+                                </div>
+                            </li>
+                            <li class="flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 mr-3 text-cyan-400 flex-shrink-0"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                <div>
+                                    <h4 class="font-semibold">Equipo Dedicado</h4>
+                                    <p class="text-sm text-gray-300">Existencia de un equipo enfocado en el soporte de primer nivel.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-3 bg-sky-900/30 border border-sky-700 rounded-xl p-8">
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Oportunidades de Mejora (ITIL)</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li><strong class="text-sky-300">Gestión de Incidentes:</strong> Respuesta reactiva. Faltan protocolos de comunicación y escalamiento para crisis.</li>
+                            <li><strong class="text-sky-300">Gestión de Problemas:</strong> No se ataca la causa raíz de problemas recurrentes (Top 5 casos), incrementando la carga operativa.</li>
+                            <li><strong class="text-sky-300">Gestión del Conocimiento:</strong> TMO elevado (13-25 min) sugiere una base de conocimientos (KCS) deficiente para el N1.</li>
+                            <li><strong class="text-sky-300">Herramientas Tecnológicas:</strong> Ausencia de herramientas para gestión de crisis y automatización de tareas repetitivas.</li>
+                        </ul>
+                        <div class="mt-6 pt-4 border-t border-sky-800">
+                            <p class="font-bold text-lg text-white">Impacto:</p>
+                            <p class="text-md text-gray-300">Procesos ineficientes, sobrecarga del equipo y una promesa de servicio rota.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Estructural -->
+        <section id="slide-3" class="slide p-8">
+            <div class="slide-content container mx-auto">
+                 <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-2 text-cyan-400">3. Subsistema Estructural</h2>
+                    <p class="text-xl mb-12 font-light">La Arquitectura del Equipo</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="glass-card rounded-xl p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">Organización Actual</h3>
+                        <p class="text-sm"><strong>18 agentes</strong> para cubrir horarios complejos y múltiples productos.</p>
+                        <p class="mt-2 text-sm">Equipo <strong>multigeneracional</strong> con diversidad en estilos de trabajo y comunicación.</p>
+                    </div>
+                    <div class="glass-card rounded-xl p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">Ventajas vs. Desventajas</h3>
+                        <div class="flex items-center text-green-400 mb-2 text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a2 2 0 0 1 1.79 1.11L15 5.88Z"/></svg>
+                            <span class="font-semibold">Ventaja:</span>&nbsp;Potencial de diversas perspectivas.
+                        </div>
+                        <div class="flex items-start text-red-400 text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 mt-1 flex-shrink-0"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22h0a2 2 0 0 1-1.79-1.11L9 18.12Z"/></svg>
+                            <div><span class="font-semibold">Desventaja:</span> Estructura rígida, inflexible y vulnerable a ausencias. No soporta una operación 24/7.</div>
+                        </div>
+                    </div>
+                     <div class="glass-card rounded-xl p-6">
+                        <h3 class="text-xl font-bold mb-3 text-white">Competencias Laborales</h3>
+                        <p class="text-sm">Brechas evidentes en competencias técnicas y blandas.</p>
+                        <p class="mt-2 text-sm">Falta de <strong>polivalencia</strong> y <strong>cross-training</strong>, lo que aumenta la dependencia de personal específico.</p>
+                    </div>
+                </div>
+                <div class="mt-10 bg-red-900/50 border border-red-500 rounded-xl p-6 text-center">
+                    <p class="font-bold text-lg text-red-300">Impacto Global del Subsistema:</p>
+                    <p class="text-md text-white">Una estructura frágil, no preparada para escalar o adaptarse a las nuevas demandas del negocio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Psicosocial y Administrativo -->
+        <section id="slide-4" class="slide p-8">
+            <div class="slide-content container mx-auto">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-2 text-cyan-400">4. Subsistemas Psicosocial y Administrativo</h2>
+                    <p class="text-xl mb-12 font-light">El Corazón y el Pulso de la Productividad</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-stretch">
+                    <div class="glass-card rounded-xl p-8 flex flex-col">
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Diagnóstico Psicosocial (Cultura)</h3>
+                        <p class="mb-4">Resultados críticos de la encuesta laboral:</p>
+                        <ul class="space-y-3 text-sm flex-grow">
+                            <li class="flex items-start">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-red-400 flex-shrink-0 mt-0.5"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                <div>Baja calificación en <strong class="font-semibold text-white">equidad e imparcialidad</strong>.</div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-red-400 flex-shrink-0 mt-0.5"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                <div>Existencia de <strong class="font-semibold text-white">fricciones internas</strong> y "silencios".</div>
+                            </li>
+                             <li class="flex items-start">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 mr-2 text-red-400 flex-shrink-0 mt-0.5"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                <div>Alto <strong class="font-semibold text-white">desgaste emocional</strong> (burnout).</div>
+                            </li>
+                        </ul>
+                        <p class="mt-4 pt-4 border-t border-slate-700 text-sm">El <strong>liderazgo actual</strong> no está logrando cohesionar al equipo ni generar un ambiente de confianza.</p>
+                    </div>
+                    <div class="bg-cyan-900/40 border border-cyan-700 rounded-xl p-8 flex flex-col">
+                         <h3 class="text-2xl font-semibold mb-4 text-white">Diagnóstico Administrativo (Productividad)</h3>
+                        <p class="text-lg font-semibold text-cyan-300">Conexión Directa e Innegable</p>
+                        <p class="mb-4 text-sm">Un clima laboral negativo impacta directamente en los indicadores de gestión:</p>
+                        <ul class="space-y-2 text-sm flex-grow">
+                           <li class="flex"><strong class="text-cyan-400 w-6 text-center">→</strong> Desmotivación y burnout aumentan TMO y errores.</li>
+                           <li class="flex"><strong class="text-cyan-400 w-6 text-center">→</strong> Falta de colaboración afecta resolución en primer contacto.</li>
+                           <li class="flex"><strong class="text-cyan-400 w-6 text-center">→</strong> Percepción de inequidad reduce el compromiso en crisis.</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-cyan-800 text-center">
+                            <p class="text-md font-bold text-white">Conclusión: El bienestar del equipo es un prerrequisito para el alto rendimiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Estrategia -->
+        <section id="slide-5" class="slide p-8">
+            <div class="slide-content container mx-auto">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold mb-2 text-cyan-400">5. Formulación Estratégica</h2>
+                    <p class="text-xl mb-8 font-light">Hacia una Mesa de Servicio de Alto Desempeño</p>
+                </div>
+
+                <div class="bg-slate-800 rounded-xl p-6 text-center mb-8">
+                    <h3 class="text-xl font-semibold text-cyan-400">Objetivo Estratégico de Productividad</h3>
+                    <p class="mt-2 max-w-3xl mx-auto">Incrementar la eficiencia operativa en un <strong class="font-bold text-cyan-300">40%</strong> para el cierre de 2025, a través de la optimización de procesos, el desarrollo del talento y la automatización, para reducir la pérdida de clientes a <strong class="font-bold text-cyan-300">menos del 5% anual</strong>.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+                    <!-- Estrategia 1 -->
+                    <div class="glass-card rounded-lg p-5 transform hover:-translate-y-2 transition-transform duration-300">
+                        <h4 class="font-bold text-lg text-white">1. Reingeniería de Procesos (ITIL 4)</h4>
+                        <p class="text-xs text-cyan-400 mb-2">(Estrategia FO)</p>
+                        <p class="text-sm"><strong class="text-gray-300">Acción:</strong> Mapear flujos, optimizar y crear una base de conocimiento dinámica (KCS).</p>
+                        <p class="text-sm mt-2"><strong class="text-gray-300">Impacto:</strong> Reduce TMO, disminuye escalamientos y estandariza la calidad.</p>
+                    </div>
+                    <!-- Estrategia 2 -->
+                    <div class="glass-card rounded-lg p-5 transform hover:-translate-y-2 transition-transform duration-300">
+                        <h4 class="font-bold text-lg text-white">2. Modernización Estructural y Talento</h4>
+                         <p class="text-xs text-cyan-400 mb-2">(Estrategia DO)</p>
+                        <p class="text-sm"><strong class="text-gray-300">Acción:</strong> Implementar turnos flexibles para 24/7 y lanzar plan de upskilling y cross-training.</p>
+                        <p class="text-sm mt-2"><strong class="text-gray-300">Impacto:</strong> Asegura cobertura, aumenta flexibilidad y cierra brechas de conocimiento.</p>
+                    </div>
+                    <!-- Estrategia 3 -->
+                    <div class="glass-card rounded-lg p-5 transform hover:-translate-y-2 transition-transform duration-300">
+                        <h4 class="font-bold text-lg text-white">3. Liderazgo Servidor y Bienestar</h4>
+                         <p class="text-xs text-cyan-400 mb-2">(Estrategia WO)</p>
+                        <p class="text-sm"><strong class="text-gray-300">Acción:</strong> Talleres de liderazgo, programa de reconocimiento y feedback 1-a-1 constante.</p>
+                        <p class="text-sm mt-2"><strong class="text-gray-300">Impacto:</strong> Mejora el clima laboral, reconstruye la confianza y reduce el burnout.</p>
+                    </div>
+                    <!-- Estrategia 4 -->
+                    <div class="glass-card rounded-lg p-5 transform hover:-translate-y-2 transition-transform duration-300">
+                        <h4 class="font-bold text-lg text-white">4. Automatización Inteligente</h4>
+                         <p class="text-xs text-cyan-400 mb-2">(Estrategia FA)</p>
+                        <p class="text-sm"><strong class="text-gray-300">Acción:</strong> Introducir un chatbot con IA para consultas frecuentes y RPA para tickets de correo.</p>
+                        <p class="text-sm mt-2"><strong class="text-gray-300">Impacto:</strong> Reduce carga manual 15-20%, libera agentes para casos complejos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation -->
+    <nav class="fixed bottom-4 right-4 z-50 flex flex-col space-y-2">
+        <button onclick="navigate(-1)" class="bg-cyan-500/50 hover:bg-cyan-500 text-white rounded-full p-3 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path d="m18 15-6-6-6 6"/></svg>
+        </button>
+        <button onclick="navigate(1)" class="bg-cyan-500/50 hover:bg-cyan-500 text-white rounded-full p-3 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+    </nav>
+    <div id="progress-bar" class="fixed top-0 left-0 h-1 bg-cyan-400 transition-all duration-300"></div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+        const progressBar = document.getElementById('progress-bar');
+
+        function showSlide(index) {
+            const slide = slides[index];
+            if (slide) {
+                slide.scrollIntoView({ behavior: 'smooth' });
+                updateProgressBar(index);
+            }
+        }
+
+        function updateProgressBar(index) {
+            const percentage = ((index + 1) / slides.length) * 100;
+            progressBar.style.width = percentage + '%';
+        }
+
+        function navigate(direction) {
+            currentSlide += direction;
+            if (currentSlide < 0) {
+                currentSlide = 0;
+            }
+            if (currentSlide >= slides.length) {
+                currentSlide = slides.length - 1;
+            }
+            showSlide(currentSlide);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+                e.preventDefault();
+                navigate(1);
+            } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+                e.preventDefault();
+                navigate(-1);
+            }
+        });
+        
+        // Update progress on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const slideIndex = Array.from(slides).indexOf(entry.target);
+                    currentSlide = slideIndex;
+                    updateProgressBar(slideIndex);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        slides.forEach(slide => observer.observe(slide));
+        
+        // Initial state
+        updateProgressBar(0);
+
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
